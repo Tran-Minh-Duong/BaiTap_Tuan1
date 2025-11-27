@@ -1,0 +1,7 @@
+C:\Users\DELL\source\repos\BaiTap_Tuan1\BaiTap_Tuan1\bin\Debug\BaiTap_Tuan1.exe.config
+C:\Users\DELL\source\repos\BaiTap_Tuan1\BaiTap_Tuan1\bin\Debug\BaiTap_Tuan1.exe
+C:\Users\DELL\source\repos\BaiTap_Tuan1\BaiTap_Tuan1\bin\Debug\BaiTap_Tuan1.pdb
+C:\Users\DELL\source\repos\BaiTap_Tuan1\BaiTap_Tuan1\obj\Debug\BaiTap_Tuan1.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\BaiTap_Tuan1\BaiTap_Tuan1\obj\Debug\BaiTap_Tuan1.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\BaiTap_Tuan1\BaiTap_Tuan1\obj\Debug\BaiTap_Tuan1.exe
+C:\Users\DELL\source\repos\BaiTap_Tuan1\BaiTap_Tuan1\obj\Debug\BaiTap_Tuan1.pdb
